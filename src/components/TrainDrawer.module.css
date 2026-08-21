@@ -144,6 +144,28 @@
   font-weight: 600;
 }
 
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  max-width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #ead2da;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
 .section {
   display: grid;
   grid-template-columns: 36px minmax(0, 1fr);

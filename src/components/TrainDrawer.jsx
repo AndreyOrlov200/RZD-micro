@@ -121,6 +121,11 @@ function TrainOverview({ train, route }) {
         <span>{train.route.length > 1 ? formatStops(train.route.length - 1) : 'Маршрут уточняется'}</span>
         <span>{formatExcursions(train.excursions.length)}</span>
       </div>
+      {Array.isArray(train.tags) && train.tags.length > 0 && (
+        <ul className={styles.tags} role="list" aria-label="Темы поездки">
+          {train.tags.map((tag) => <li key={tag}>{tag}</li>)}
+        </ul>
+      )}
     </section>
   )
 }
