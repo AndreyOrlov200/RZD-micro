@@ -1,0 +1,83 @@
+.siteHeader {
+  min-height: 64px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.94);
+}
+
+.inner {
+  display: flex;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.brandMark {
+  position: relative;
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--accent);
+}
+
+.brandMark::before,
+.brandMark::after,
+.brandMark span {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #fff;
+  content: "";
+}
+
+.brandMark::before {
+  left: 6px;
+}
+
+.brandMark span {
+  left: 13px;
+}
+
+.brandMark::after {
+  right: 6px;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .brand:hover {
+    color: var(--accent-dark);
+  }
+}
+
+@media (max-width: 760px) {
+  .siteHeader,
+  .inner {
+    min-height: 58px;
+  }
+}
+
+@media (max-width: 420px) {
+  .note {
+    display: none;
+  }
+}

@@ -1,0 +1,339 @@
+.root {
+  display: grid;
+  min-width: 0;
+  min-height: 236px;
+  grid-template-columns: minmax(0, 1fr) 292px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 0 6px 24px rgba(24, 30, 40, 0.05);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.main {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: 184px minmax(0, 1fr);
+  padding: 0;
+  border: 0;
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+}
+
+.routeMap {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 22px;
+  background: radial-gradient(circle at 120% -10%, rgba(255, 255, 255, 0.12) 0 26%, transparent 27%), #252b31;
+  color: #fff;
+}
+
+.routeType {
+  margin-bottom: auto;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.routeOrigin {
+  margin-bottom: 14px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+
+.rail {
+  position: relative;
+  display: flex;
+  height: 14px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 9px;
+}
+
+.rail::before {
+  position: absolute;
+  right: 3px;
+  left: 3px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.42);
+  content: "";
+}
+
+.rail i {
+  position: relative;
+  z-index: 1;
+  width: 8px;
+  height: 8px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #252b31;
+}
+
+.rail i:first-child,
+.rail i:last-child {
+  width: 12px;
+  height: 12px;
+  background: #fff;
+}
+
+.routeCount {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
+}
+
+.content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 22px 24px;
+}
+
+.heading {
+  display: block;
+  min-width: 0;
+}
+
+.region {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.title {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--ink);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+
+.routeLabel {
+  display: block;
+  margin-bottom: 3px;
+  color: #343b43;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.stops {
+  display: -webkit-box;
+  margin-bottom: 0;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+.description {
+  display: -webkit-box;
+  margin-top: 13px;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.48;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: auto;
+  padding-top: 14px;
+  color: #424a53;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.facts > span { position: relative; }
+
+.facts > span + span::before {
+  position: absolute;
+  top: 50%;
+  left: -11px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--line-strong);
+  content: "";
+}
+
+.offer {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 22px 24px;
+  border-left: 1px solid var(--line);
+  background: var(--surface-muted);
+}
+
+.priceBlock > span,
+.datesLabel,
+.noDates {
+  display: block;
+  color: var(--tertiary);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.priceBlock strong {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.dates { margin-top: 20px; }
+
+.dateRow {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 7px;
+}
+
+.dateRow button,
+.moreDates {
+  display: inline-flex;
+  min-width: 0;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 4px;
+  border: 1px solid #d8b8c3;
+  border-radius: 9px;
+  background: #fff;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.moreDates {
+  border-color: var(--line);
+  color: var(--muted);
+}
+
+.action {
+  display: inline-flex;
+  width: 100%;
+  min-height: 46px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding: 10px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .root:hover {
+    border-color: #c7b3b9;
+    box-shadow: 0 12px 32px rgba(24, 30, 40, 0.09);
+    transform: translateY(-1px);
+  }
+
+  .main:hover .title { color: var(--accent); }
+
+  .dateRow button:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .action:hover {
+    border-color: var(--accent-dark);
+    background: var(--accent-dark);
+  }
+}
+
+@media (max-width: 900px) {
+  .root { grid-template-columns: minmax(0, 1fr) 270px; }
+  .main { grid-template-columns: 146px minmax(0, 1fr); }
+  .routeMap { padding: 18px; }
+  .content,
+  .offer { padding: 20px; }
+}
+
+@media (max-width: 760px) {
+  .root {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    border-radius: 16px;
+  }
+
+  .main { grid-template-columns: minmax(0, 1fr); }
+  .routeMap { display: none; }
+
+  .content {
+    min-height: 176px;
+    padding: 18px;
+  }
+
+  .title { font-size: 21px; line-height: 1.23; }
+  .description { margin-top: 10px; }
+  .facts { padding-top: 12px; }
+
+  .offer {
+    padding: 14px 18px 16px;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .priceBlock {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .priceBlock strong {
+    flex: 0 0 auto;
+    margin-top: 0;
+    font-size: 21px;
+  }
+
+  .dates { margin-top: 12px; }
+  .dateRow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  .dateRow button,
+  .moreDates { min-height: 44px; }
+
+  .action { min-height: 48px; margin-top: 12px; }
+}
+
+@media (max-width: 420px) {
+  .content { min-height: 172px; }
+  .description { -webkit-line-clamp: 1; }
+}
