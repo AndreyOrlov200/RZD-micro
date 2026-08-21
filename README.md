@@ -29,4 +29,3 @@
 
 - Для написания CSS стилей
 - Создание boilerplate кода
-- написания deploy pages для git hub
